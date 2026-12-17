@@ -1,6 +1,6 @@
 # Gamma Guardian
 
-A 2D action-educational game built in Unity where you defend the human body from bacterial infections, manage inflammatory cytokines, and support the immune system across a tutorial and five playable levels.
+A 2D action-educational game built in Unity where you defend the human body from bacterial infections, manage inflammatory cytokines, and support the immune system.
 
 ## Tech Stack & Tools
 
